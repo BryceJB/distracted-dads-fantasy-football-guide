@@ -1,0 +1,12 @@
+streamlit>=1.37,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+pyarrow>=18,<27
+scikit-learn>=1.5,<2
+plotly>=5.23,<7
+reportlab>=4.2,<5
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+lxml>=5.2,<7
+rapidfuzz>=3.9,<4
+joblib>=1.4,<2
