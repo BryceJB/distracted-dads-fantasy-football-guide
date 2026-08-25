@@ -24,8 +24,7 @@ I also replayed the model against 2025 Fantasy Football Calculator ADP. Across 2
 
 Built with Python, Streamlit, pandas, scikit-learn, Plotly, ReportLab, nflverse, and NFL Next Gen Stats.
 
-Code, methodology, model card, tests, and limitations:
-https://github.com/BryceJB/distracted-dads-fantasy-football-guide
+The repository is currently private, but I am happy to share a technical walkthrough of the methodology, model card, tests, and limitations.
 
 I would love feedback from people working in sports analytics, ML evaluation, or fantasy-football tooling.
 
@@ -268,6 +267,6 @@ Use a 4:5 document format, ideally 1080 x 1350 px per panel. Keep the headline a
 - [ ] Add the supplied alt text, or a shorter equivalent, to every uploaded image.
 - [ ] Export carousel panels at 1080 x 1350 px and verify text remains readable on a phone.
 - [ ] Open every PDF and screenshot after export to check clipping, tiny text, and stale metrics.
-- [x] Insert the public GitHub repository link and final feedback CTA.
+- [x] Add the final feedback CTA and avoid linking to the private repository.
 - [ ] Verify the linked repository has a clear README, setup instructions, attribution, and no committed credentials.
 - [ ] Keep claims focused on chronological prediction error, rank agreement, transparent value comparison, and reproducibility - not guaranteed fantasy wins.
